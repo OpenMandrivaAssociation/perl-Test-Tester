@@ -3,11 +3,11 @@
 Summary:	Ease testing test modules built with Test::Builder
 Name:		perl-%{module}
 Version:	0.109
-Release:	1
+Release:	2
 License:	GPL or Artistic
 Group:		Development/Perl
 Source0:	https://cpan.metacpan.org/modules/by-module/Test/Test-Tester-%{version}.tar.gz
-Url:		https://search.cpan.org/dist/%{module}/
+Url:		https://metacpan.org/dist/Test-Tester
 
 BuildRequires:	make
 BuildRequires:	perl(Test::Builder)
